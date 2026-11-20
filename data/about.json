@@ -1,0 +1,34 @@
+{
+ "region": "부산 금정구 남산동",
+ "nameEn": "Busan University of Foreign Studies",
+ "added": "2026-10-24T16:30",
+ "rank": 229,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "CUP",
+   "campus": "부산가톨릭대학교",
+   "km": 3.0
+  },
+  {
+   "code": "PNU",
+   "campus": "부산대학교 부산캠퍼스",
+   "km": 3.7
+  },
+  {
+   "code": "BNUE",
+   "campus": "부산교육대학교",
+   "km": 7.9
+  },
+  {
+   "code": "DIST",
+   "campus": "동원과학기술대학교",
+   "km": 8.5
+  },
+  {
+   "code": "PNU-YANGSAN",
+   "campus": "부산대학교 양산캠퍼스",
+   "km": 9.3
+  }
+ ]
+}
